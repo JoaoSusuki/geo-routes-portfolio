@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Geo Routes - Portfólio</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <style>
+    #map {
+      height: 500px;
+      width: 100%;
+      margin-top: 20px;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    input,
+    select {
+      margin: 5px 0;
+      padding: 5px;
+      width: 300px;
+    }
+
+    button {
+      padding: 5px 10px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Geo Routes - Portfólio</h1>
+  <label>Origem:</label><br>
+  <input type="text" id="origem" placeholder="Digite endereço de origem" value="São Paulo, SP" /><br>
+  <label>Destino:</label><br>
+  <input type="text" id="destino" placeholder="Digite endereço de destino" value="Rio de Janeiro, RJ" /><br>
+  <label>Modo:</label><br>
+  <select id="modo">
+    <option value="driving">Carro</option>
+    <option value="walking">A pé</option>
+    <option value="cycling">Bicicleta</option>
+  </select><br>
+  <button onclick="calcularRota()">Calcular Rota</button>
+
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
